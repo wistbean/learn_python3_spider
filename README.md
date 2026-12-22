@@ -3,10 +3,6 @@
 接下来就是，学习python的正确姿势！
 peace.
 
-# 我的小说「被调用的人」火热更新中
-
-[9.9分神作：程序员收到一封神秘邮件后改变了自己的人生](https://mp.weixin.qq.com/s/GGunXqQc2o0Dj0X5vYpSzA)
-
 # python爬虫教程从0到1
 
 ## 爬虫负基础
