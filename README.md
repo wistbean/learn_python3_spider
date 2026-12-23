@@ -3,6 +3,10 @@
 接下来就是，学习python的正确姿势！
 peace.
 
+# 有一定的 Python 爬虫基础？
+
+-[反爬虫实战教程](http://gk.link/a/12NMA)
+
 # python爬虫教程从0到1
 
 ## 爬虫负基础
